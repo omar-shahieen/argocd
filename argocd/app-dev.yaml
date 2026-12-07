@@ -13,8 +13,8 @@ spec:
     server: https://kubernetes.default.svc
     namespace: test-dev
   syncPolicy:
-    automated:
-      prune: true
-      selfHeal: true
+    automated: # auromated sync
+      prune: true # delete resources that are no longer defined in Git
+      selfHeal: true # change on cluster
     syncOptions:
       - CreateNamespace=true
