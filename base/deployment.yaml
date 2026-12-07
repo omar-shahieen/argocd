@@ -13,7 +13,6 @@ spec:
       labels:
         app: web
     spec:
-      replicas: 2
       containers:
         - name: nginx
           image: nginx:alpine
